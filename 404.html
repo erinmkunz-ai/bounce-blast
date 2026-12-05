@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bouncing Blast has moved</title>
+<meta http-equiv="refresh" content="0; url=https://erinmkunz-ai.github.io/bouncing-blast/">
+<link rel="canonical" href="https://erinmkunz-ai.github.io/bouncing-blast/">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1b2a6b; color: #fff;
+         font: 700 20px/1.4 ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif; text-align: center; padding: 24px; box-sizing: border-box; }
+  a { color: #ffd166; }
+</style>
+<script>
+  // Remove the old offline copy so this address doesn't keep showing the old game.
+  if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister())).catch(() => {});
+  if (window.caches) caches.keys().then(ks => ks.forEach(k => caches.delete(k))).catch(() => {});
+  location.replace('https://erinmkunz-ai.github.io/bouncing-blast/');
+</script>
+</head>
+<body>
+  <p>Bouncing Blast has moved!<br><a href="https://erinmkunz-ai.github.io/bouncing-blast/">Tap here to play</a></p>
+</body>
+</html>
